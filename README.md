@@ -84,7 +84,7 @@ MAIL_PORT=1025
 
 ## Author
 
-**Abdelrahman Elsaid**
+**Abdelrahman Al Saeed**
 GitHub: [@abdo633](https://github.com/abdo633)
 
 Built as part of my Full Stack Web Development training at NTI.
